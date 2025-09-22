@@ -20,8 +20,8 @@ const Hero = () => {
 
       <div className="container position-relative z-index-1">
         <div className="row">
-          <div className="col-lg-6">
-            <h1 className="display-3 fw-bold text-white mb-4">
+          <div className="d-flex flex-column align-items-start col-lg-6 col-md-10 col-12 text-start">
+            <h1 className="d-flex flex-row justify-content-start display-4 fw-bold text-white mb-4">
               Crafting Kitchens
               <br />
               That Feel Like Home

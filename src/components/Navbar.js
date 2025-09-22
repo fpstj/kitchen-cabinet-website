@@ -19,7 +19,7 @@ const Navbar = () => {
         </button>
 
         <div className="collapse navbar-collapse" id="navbarNav">
-          <ul className="navbar-nav d-flex flex-row justify-content-center flex-grow-1 mx-auto">
+          <ul className="navbar-nav d-flex flex-row justify-content-end flex-grow-1 mx-auto">
             <li className="nav-item">
               <a className="nav-link" href="#home">
                 Home

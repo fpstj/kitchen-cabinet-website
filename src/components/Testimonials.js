@@ -8,7 +8,7 @@ const TestimonialsSection = () => {
         <div className="row">
           {/* Left side - Header and content */}
           <div className="col-lg-5">
-            <div className="mb-3">
+            <div className="text-start mb-3">
               <span
                 className="text-uppercase fw-semibold"
                 style={{
@@ -20,19 +20,23 @@ const TestimonialsSection = () => {
                 ■ FROM OUR CLIENTS
               </span>
             </div>
-            <h2 className="display-5 fw-bold mb-4" style={{ color: "#1f2937" }}>
-              What Homeowners
-              <br />
-              Are Saying
+            <h2
+              className="text-start display-5 fw-bold fs-3 mb-4"
+              style={{ color: "#1f2937" }}
+            >
+              What Homeowners Are Saying
             </h2>
-            <p className="text-muted mb-5" style={{ lineHeight: "1.7" }}>
+            <p
+              className="text-start text-muted fs-5 mb-5"
+              style={{ lineHeight: "1.7" }}
+            >
               Under new ownership, Kelly and her team made miracles. I now have
               the most beautiful kitchen imaginable.
             </p>
 
-            <div className="d-flex gap-3">
+            <div className="d-flex align-items-end justify-content-start gap-3 mt-5 pt-5">
               <button
-                className="btn px-4 py-3 fw-semibold"
+                className="btn btn-sm px-3 py-2 fw-semibold"
                 style={{
                   backgroundColor: "#d97706",
                   color: "white",
@@ -43,7 +47,7 @@ const TestimonialsSection = () => {
                 View All Testimonials
               </button>
               <button
-                className="btn px-4 py-3 fw-semibold"
+                className="btn btn-sm px-3 py-2 fw-semibold"
                 style={{
                   backgroundColor: "#374151",
                   color: "white",
@@ -85,7 +89,7 @@ const TestimonialsSection = () => {
                 </div>
 
                 {/* Quote */}
-                <blockquote className="mb-4">
+                <blockquote className="text-start mb-4">
                   <h5 className="fw-bold mb-3" style={{ color: "#1f2937" }}>
                     "The Cabinets Are So Beautiful, And Very Well Made. Superior
                     Quality."
@@ -117,14 +121,14 @@ const TestimonialsSection = () => {
                         objectFit: "cover",
                       }}
                     />
-                    <div>
+                    <div className="d-flex flex row text-start">
                       <h6
                         className="mb-0 fw-semibold"
                         style={{ color: "#1f2937" }}
                       >
                         Addison Peters
                       </h6>
-                      <small className="text-muted">Sarasota, FL</small>
+                      <small className="fs-6 text-muted">Sarasota, FL</small>
                     </div>
                   </div>
 

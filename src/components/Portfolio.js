@@ -50,18 +50,20 @@ const Portfolio = () => {
     <section className="py-5 bg-light">
       <div className="container">
         <div className="row align-items-center mb-4">
-          <div className="col">
+          <div className="d-flex flex-column col-lg-8 text-start">
             <p className="text-uppercase text-muted small fw-semibold mb-2">
               OUR WORK
             </p>
-            <h2 className="display-5 fw-bold mb-0">See the Possibilities</h2>
+            <h2 className="text-secondary display-5 fw-bold mb-0">
+              See the Possibilities
+            </h2>
           </div>
           <div className="col-auto">
             <div className="d-flex gap-2">
-              <button className="btn btn-warning px-4 py-3 fw-semibold">
+              <button className="btn btn-warning px-3 py-2 fw-semibold">
                 Book a Free Consultation
               </button>
-              <button className="btn btn-outline-dark px-4 py-3 fw-semibold">
+              <button className="btn btn-outline-dark px-3 py-2 fw-semibold">
                 View Full Gallery
               </button>
             </div>
@@ -134,8 +136,10 @@ const Portfolio = () => {
           </div>
 
           <div className="col-lg-4 ps-lg-4 mt-4 mt-lg-0">
-            <div className="h-100 d-flex flex-column justify-content-center">
-              <h3 className="fw-bold mb-3">{projects[currentSlide].title}</h3>
+            <div className="h-100 d-flex flex-column justify-content-start text-start">
+              <h3 className="fw-bold text-secondary mb-3">
+                {projects[currentSlide].title}
+              </h3>
               <p className="text-muted mb-4">
                 {projects[currentSlide].description}
               </p>

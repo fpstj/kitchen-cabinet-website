@@ -28,7 +28,7 @@ const Services = () => {
                 />
               </div>
               <h5 className="text-white fw-bold mb-3">Kitchen Remodeling</h5>
-              <p className="text-muted small mb-0">
+              <p className="text-white-50 fs-6 small mb-0">
                 Transform your kitchen into a culinary masterpiece with our
                 comprehensive remodeling services.
               </p>
@@ -45,7 +45,7 @@ const Services = () => {
                 />
               </div>
               <h5 className="text-white fw-bold mb-3">Custom Cabinets</h5>
-              <p className="text-muted small mb-0">
+              <p className="text-white-50 fs-6 small mb-0">
                 Handcrafted cabinets built to fit your space and reflect your
                 personal style and storage needs.
               </p>
@@ -62,7 +62,7 @@ const Services = () => {
                 />
               </div>
               <h5 className="text-white fw-bold mb-3">Cabinet Refacing</h5>
-              <p className="text-muted small mb-0">
+              <p className="text-white-50 fs-6 small mb-0">
                 Give your kitchen cabinets a brand new look with our
                 professional refacing services.
               </p>
@@ -81,7 +81,7 @@ const Services = () => {
               <h5 className="text-white fw-bold mb-3">
                 Countertop Replacement
               </h5>
-              <p className="text-muted small mb-0">
+              <p className="text-white-50 fs-6 small mb-0">
                 Upgrade your kitchen with beautiful, durable countertops that
                 complement your cabinetry.
               </p>
@@ -90,7 +90,7 @@ const Services = () => {
         </div>
 
         <div className="text-center">
-          <button className="btn btn-warning btn-lg px-4 py-3 fw-semibold me-3">
+          <button className="btn btn-warning px-3 py-2 fw-semibold me-3">
             Get a Free Estimate Today
           </button>
         </div>

@@ -41,7 +41,10 @@ const Footer = () => {
             </div>
 
             <div className="mt-4">
-              <p className="text-white small mb-0" style={{ opacity: "0.8" }}>
+              <p
+                className="text-white small fs-5 mb-0"
+                style={{ opacity: "0.8" }}
+              >
                 Free consultation • No obligation • Expert guidance
               </p>
             </div>

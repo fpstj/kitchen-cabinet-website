@@ -14,12 +14,14 @@ const Stats = () => {
             />
           </div>
 
-          <div className="col-lg-6 ps-lg-5 mt-5 mt-lg-0">
-            <p className="text-uppercase text-muted small fw-semibold mb-2">
+          <div className="d-flex flex-column align-items-end col-lg-6 col-md-10 col-12 text-end me-0 pe-0 pe-lg-5">
+            <p className="text-uppercase text-muted fs-5 small fw-semibold mb-2">
               WHY CHOOSE US
             </p>
-            <h2 className="display-5 fw-bold mb-4">Design That Reflects You</h2>
-            <p className="text-muted mb-5">
+            <h2 className="display-5 fs-1 fw-bold mb-4 text-muted">
+              Design That Reflects You
+            </h2>
+            <p className="fs-5 text-muted mb-5">
               At Logosipsum Cabinetry, we understand that a kitchen should be
               more than functional – it should reflect you. That's why our team
               of expert craftsmen designs custom cabinetry that seamlessly
@@ -32,50 +34,58 @@ const Stats = () => {
             <div className="row g-4 mb-5">
               <div className="col-6 col-sm-3">
                 <div className="text-center">
-                  <h3 className="display-6 fw-bold text-warning mb-1">20+</h3>
-                  <p className="small text-muted fw-semibold mb-0">
+                  <h3 className="display-6 fs-2 fw-bold text-warning mb-1">
+                    20+
+                  </h3>
+                  <p className="small fs-5 text-muted fw-semibold mb-0">
                     Years of Experience
                   </p>
-                  <p className="small text-muted">In business</p>
+                  <p className="small fs-6 text-muted">In business</p>
                 </div>
               </div>
 
               <div className="col-6 col-sm-3">
                 <div className="text-center">
-                  <h3 className="display-6 fw-bold text-warning mb-1">500+</h3>
-                  <p className="small text-muted fw-semibold mb-0">
+                  <h3 className="display-6 fs-2 fw-bold text-warning mb-1">
+                    500+
+                  </h3>
+                  <p className="small fs-5 text-muted fw-semibold mb-0">
                     Kitchens Transformed
                   </p>
-                  <p className="small text-muted">Across the region</p>
+                  <p className="small fs-6 text-muted">Across the region</p>
                 </div>
               </div>
 
               <div className="col-6 col-sm-3">
                 <div className="text-center">
-                  <h3 className="display-6 fw-bold text-warning mb-1">100%</h3>
-                  <p className="small text-muted fw-semibold mb-0">
+                  <h3 className="display-6 fs-2 fw-bold text-warning mb-1">
+                    100%
+                  </h3>
+                  <p className="small fs-5 text-muted fw-semibold mb-0">
                     Custom-Built Cabinetry
                   </p>
-                  <p className="small text-muted">Tailored to you</p>
+                  <p className="small fs-6 text-muted">Tailored to you</p>
                 </div>
               </div>
 
               <div className="col-6 col-sm-3">
                 <div className="text-center">
-                  <h3 className="display-6 fw-bold text-warning mb-1">4.9</h3>
-                  <p className="small text-muted fw-semibold mb-0">
+                  <h3 className="display-6 fs-2 fw-bold text-warning mb-1">
+                    4.9
+                  </h3>
+                  <p className="small fs-5 text-muted fw-semibold mb-0">
                     Client Satisfaction
                   </p>
-                  <p className="small text-muted">Rating average</p>
+                  <p className="small fs-6 text-muted">Rating average</p>
                 </div>
               </div>
             </div>
 
             <div className="d-flex flex-wrap gap-3">
-              <button className="btn btn-warning btn-lg px-4 py-3 fw-semibold">
+              <button className="btn btn-warning btn-sm px-3 py-2 fw-semibold">
                 Book a Free Consultation
               </button>
-              <button className="btn btn-outline-dark btn-lg px-4 py-3 fw-semibold">
+              <button className="btn btn-outline-dark btn-sm px-3 py-2 fw-semibold">
                 Learn More About Us
               </button>
             </div>
