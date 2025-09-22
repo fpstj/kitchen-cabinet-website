@@ -1,13 +1,13 @@
 import React from "react";
-// import HeroImg from "../assets/photos/hero.jpg";
+import HeroImg from "../assets/photos/hero.jpg";
 
 const Hero = () => {
   return (
     <section
       className="hero-section position-relative d-flex align-items-center min-vh-100"
       style={{
-        // backgroundImage: `url(${HeroImg})`,
-        backgroundImage: `url('/images/hero.jpg')`,
+        backgroundImage: `url(${HeroImg})`,
+        // backgroundImage: `url('/images/hero.jpg')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
