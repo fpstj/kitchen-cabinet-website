@@ -1,9 +1,10 @@
 {
   "files": {
     "main.css": "/kitchen-cabinet-website/static/css/main.5e625e1c.css",
-    "main.js": "/kitchen-cabinet-website/static/js/main.580a1e7c.js",
+    "main.js": "/kitchen-cabinet-website/static/js/main.e0c10f28.js",
     "static/js/453.0a4c6c2f.chunk.js": "/kitchen-cabinet-website/static/js/453.0a4c6c2f.chunk.js",
     "static/media/about-us.jpg": "/kitchen-cabinet-website/static/media/about-us.4bf20d256d9db62473d0.jpg",
+    "static/media/hero.jpg": "/kitchen-cabinet-website/static/media/hero.7d8eb52c8a5cd2fcd01c.jpg",
     "static/media/footer.jpg": "/kitchen-cabinet-website/static/media/footer.b16d4c36cfc8d7c2a1b1.jpg",
     "static/media/countertop-replacement.jpg": "/kitchen-cabinet-website/static/media/countertop-replacement.f07927ff01ca655d8795.jpg",
     "static/media/gallery-4.jpg": "/kitchen-cabinet-website/static/media/gallery-4.1c587597b989f3b5c80e.jpg",
@@ -16,11 +17,11 @@
     "static/media/dark.svg": "/kitchen-cabinet-website/static/media/dark.6a7d28838a4bcffb63645cbd25a732b6.svg",
     "index.html": "/kitchen-cabinet-website/index.html",
     "main.5e625e1c.css.map": "/kitchen-cabinet-website/static/css/main.5e625e1c.css.map",
-    "main.580a1e7c.js.map": "/kitchen-cabinet-website/static/js/main.580a1e7c.js.map",
+    "main.e0c10f28.js.map": "/kitchen-cabinet-website/static/js/main.e0c10f28.js.map",
     "453.0a4c6c2f.chunk.js.map": "/kitchen-cabinet-website/static/js/453.0a4c6c2f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5e625e1c.css",
-    "static/js/main.580a1e7c.js"
+    "static/js/main.e0c10f28.js"
   ]
 }
